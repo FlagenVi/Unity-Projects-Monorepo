@@ -1,0 +1,29 @@
+# Unity-generated directories
+/*/Library/
+/*/Temp/
+/*/Obj/
+/*/Build/
+/*/Builds/
+/*/WebGL Builds/
+/*/Logs/
+/*/UserSettings/
+/*/MemoryCaptures/
+/*/Recordings/
+/*/.vs/
+
+# Local credentials
+.env
+.env.*
+.npmrc
+.netrc
+.pypirc
+secrets*
+key*
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+*.jks
+.ssh/
+.aws/
